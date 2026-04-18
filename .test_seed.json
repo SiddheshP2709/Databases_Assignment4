@@ -1,0 +1,35 @@
+{
+  "base_url": "http://localhost:5000",
+  "admin": {
+    "user": "admin",
+    "password": "password123"
+  },
+  "patients": {
+    "patient1": {
+      "username": "patient1",
+      "password": "Patient1pass",
+      "member_id": null,
+      "patient_id": null
+    },
+    "patient2": {
+      "username": "patient2",
+      "password": "Patient2pass",
+      "member_id": null,
+      "patient_id": null
+    }
+  },
+  "doctors": {
+    "doctor1": {
+      "username": "doctor1",
+      "password": "Doctor1pass",
+      "member_id": null,
+      "doctor_id": null,
+      "slot_ids": []
+    }
+  },
+  "race_test": {
+    "doctor_id": null,
+    "slot_id": null,
+    "date": "2026-04-19"
+  }
+}
